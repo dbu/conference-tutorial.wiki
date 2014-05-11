@@ -1,5 +1,6 @@
-Notes of unnecessary things in the PR
+Notes of unnecessary things in the PRs to avoid later
 
+* Have COMPLETE composer.json from the very end. And minimal AppKernel to show instantiating each time.
 * https://github.com/dbu/conference-tutorial/pull/3/files#diff-13 (be careful with the bundle generate command)
 * https://github.com/dbu/conference-tutorial/pull/4 (and later again) use @PHPCR not @PHPCRODM
 * https://github.com/dbu/conference-tutorial/pull/13/files#diff-12 (space before William)
