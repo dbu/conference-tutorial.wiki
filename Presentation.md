@@ -14,6 +14,8 @@
 
 When hands-on, do them ASAP rather than demo the whole tutorial first!
 
+**1 slide goal of the application**
+
 ## 01-base-template
 
 ```
