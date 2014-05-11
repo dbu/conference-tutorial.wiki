@@ -1,16 +1,18 @@
-# Ask
-
-* Do you know Symfony2?
-* Do you use Symfony2 in projects?
-* Did you already try the CMF?
-
 ## Prepare
 
 * Composer install on very last branch
 * Use parameters.yml.dist from very last branch
 * Have fixtures at step #13?
 
+## Ask
+
+* Do you know Symfony2?
+* Do you use Symfony2 in projects?
+* Did you already try the CMF?
+
 # Tutorial
+
+When hands-on, do them ASAP rather than demo the whole tutorial first!
 
 ## 01-base-template
 
