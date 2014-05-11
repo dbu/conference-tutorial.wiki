@@ -20,6 +20,8 @@ When hands-on, do them ASAP rather than demo the whole tutorial first!
 base.html.twig
 ```
 
+http://conf.lo/app_dev.php/ => 404
+
 ## 02-setup-cmf
 
 ```
@@ -172,8 +174,6 @@ PresentationVoter.php
 
 ## 16-seo
 
-**Reload fixtures**
-
 http://conf.lo/app_dev.php/admin/dbu/conference/presentation/cms/simple/rooms/copernicus/diving-deep-into-twig/edit
 
 *reload* http://conf.lo/app_dev.php/rooms/copernicus/diving-deep-into-twig, inspect header.
@@ -187,8 +187,6 @@ base.html.twig (sonata_seo)
 ```
 
 ## 17-media
-
-**Reload fixtures**
 
 http://conf.lo/app_dev.php/schedule
 
