@@ -1,8 +1,8 @@
 ## Prepare
 
 * Composer install on very last branch
-* Use parameters.yml.dist from very last branch
-* Have fixtures at step #6
+* Use parameters.yml.dist from very last branch 
+* Have fixtures at step #17 (do not show speaker page before step 07)
 
 ## Ask
 
