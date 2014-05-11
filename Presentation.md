@@ -2,7 +2,7 @@
 
 * Composer install on very last branch
 * Use parameters.yml.dist from very last branch
-* Have fixtures at step #13?
+* Have fixtures at step #6
 
 ## Ask
 
