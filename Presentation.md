@@ -120,3 +120,80 @@ routing.yml, SubscribeController.php
 base.html.twig (footer)
 LoadOverviewData.php (MenuNode)
 ```
+
+## 12-frontend-editing
+
+Login is standard Symfony2.
+
+```
+composer.json (downloadCreateAndCkeditor)
+cmf_mappings folder => speaker
+views/Speaker/overview.html.twig
+base.html.twig
+```
+
+http://conf.lo/app_dev.php/speakers *edit. reload with unsaved changes.*
+
+## 13-sonata-admin
+
+**app/console cache:clear**
+
+**Show the admin**
+
+```
+config_admin.yml
+security.yml => ROLE_SONATA_ADMIN, ^/admin
+PresentationAdmin.php
+```
+
+## 14-publish-workflow
+
+Implement PublishableInterface or PublishTimePeriodInterface
+
+*Demo in admin and frontend (unpublish Matthias Noback, Awesome REST publish tomorrow)*
+
+```
+presentation_preview.html.twig (cmf_is_published)
+config_admin.yml (admin extensions)
+SpeakerAdmin.php (label_confirmed)
+```
+
+**1 slide publish workflow**
+
+http://conf.lo/app_dev.php/schedule *no speaker but a talk*
+
+## 15-custom-publish-voter
+
+```
+PresentationVoter.php
+```
+
+## 16-seo
+
+**Reload fixtures**
+
+http://conf.lo/app_dev.php/admin/dbu/conference/presentation/cms/simple/rooms/copernicus/diving-deep-into-twig/edit
+
+*reload* http://conf.lo/app_dev.php/rooms/copernicus/diving-deep-into-twig, inspect header.
+
+```
+config.yml (seo)
+messages.en.yml (title)
+Presentation.php
+SubscribeController.php
+base.html.twig (sonata_seo)
+```
+
+## 17-media
+
+**Reload fixtures**
+
+http://conf.lo/app_dev.php/schedule
+
+Admin a speaker.
+
+```
+Speaker.php
+config.yml liip_imagine, cmf_media
+list_compact.html.twig
+```
