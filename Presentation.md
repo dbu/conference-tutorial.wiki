@@ -197,3 +197,65 @@ Speaker.php
 config.yml liip_imagine, cmf_media
 list_compact.html.twig
 ```
+
+# Future
+
+## 18-blocks
+
+**Reload fixtures**
+
+```
+base.html.twig (render, fallback)
+```
+
+Create SimpleBlock in Admin. (Noback hat schon einen)
+
+## 19-slideshow
+
+**Reload fixtures**
+
+http://conf.lo/app_dev.php/
+
+```
+home.html.twig
+LoadOverviewDate.php _template
+```
+
+## 20-custom-block
+
+Manually create the block on the schedule page.
+
+```
+RecentlyAddedBlock.php
+RecentlyAddedBlockService.php
+RecentlyAddedBlockAdmin.php
+```
+
+Show in admin.
+
+## 21-translation
+
+**Reload fixtures**
+
+Page locale pattern in admin. Translate one presentation to demo.
+
+```
+config.yml (lunetics, %locales%, doctrine, cmf_core)
+routing.yml home_redirect
+base.html.twig (locale_chooser)
+config_admin.yml (translatable extension)
+```
+
+**1 slide translation**
+
+*But URL is not translated*
+
+## 22-separate...
+
+**Reload fixtures**
+
+*1 slide routing+menu*
+
+```
+explain new fixtures.
+```
