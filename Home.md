@@ -20,4 +20,6 @@ You do not need to create a database yet, however.
 
 Then [configure filesystem permissions](http://symfony.com/doc/2.3/book/installation.html#configuration-and-setup).
 
+[Set up a web server](http://symfony.com/doc/2.3/cookbook/configuration/web_server_configuration.html) to point to the `web` folder.
+
 Now have a look at the [pull requests](https://github.com/dbu/conference-tutorial/pulls?direction=asc) to see the steps to build a conference website with the Symfony2 CMF.
