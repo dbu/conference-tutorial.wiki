@@ -6,3 +6,4 @@ Notes of unnecessary things in the PRs to avoid later
 * https://github.com/dbu/conference-tutorial/pull/13/files#diff-12 (space before William)
 * https://github.com/dbu/conference-tutorial/pull/13/files#diff-15 (reference target document, init speakers, removeElement and not just remove)
 * LoadOverviewData speakers page assigned to $schedule. do not use setPosition as we change in https://github.com/dbu/conference-tutorial/pull/7/files#diff-1
+* Room document is missing createjs mapping
