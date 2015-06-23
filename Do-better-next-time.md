@@ -1,3 +1,4 @@
+* Update to new version of cmf, notably the Menu things and sonata admin
 * Follow new Symfony Best Practices and build things in AppBundle
 * Use `@Field` instead of `@String` etc annotations for PHP 7 compatibility
 
