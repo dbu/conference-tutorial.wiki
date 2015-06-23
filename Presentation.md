@@ -133,7 +133,7 @@ Login is standard Symfony2.
 
 ```
 composer.json (downloadCreateAndCkeditor)
-cmf_mappings folder => speaker
+rdf_mappings folder => speaker
 views/Speaker/overview.html.twig
 base.html.twig
 ```
