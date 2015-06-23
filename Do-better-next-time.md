@@ -1,4 +1,5 @@
 * Follow new Symfony Best Practices and build things in AppBundle
+* Use `@Field` instead of `@String` etc annotations for PHP 7 compatibility
 
 Notes of unnecessary things in the PRs to avoid later
 
