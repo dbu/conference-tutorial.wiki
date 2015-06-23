@@ -1,3 +1,5 @@
+* Follow new Symfony Best Practices and build things in AppBundle
+
 Notes of unnecessary things in the PRs to avoid later
 
 * Have COMPLETE composer.json from the very end. And minimal AppKernel to show instantiating each time.
