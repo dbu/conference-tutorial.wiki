@@ -204,18 +204,27 @@ list_compact.html.twig
 
 **Clear Cache** (new translation file)
 
+**Reload fixtures**
+
+Page locale pattern in admin. Translate one presentation to demo.
+
 ```
 AppKernel => LuneticsLocaleBundle
 base.html.twig => locale_switcher
 config.yml => doctrine_phpcr.odm.locales, cmf_core.multilang.locales, lunetics_locale
-LoadOverviewData => setAddLocalePattern, bindTranslation
+LoadOverviewData => setOption('add_locale_pattern', true), bindTranslation
+routing.yml home_redirect
+config_admin.yml (translatable extension)
 ```
+**1 slide translation**
+
+*But URL is not translated*
 
 ## 19-translated-urls
 
 **Load fixtures**
 
-**1 Slide**
+**1 slide routing+menu**
 
 Separate routes for translated URLs
 
@@ -257,30 +266,3 @@ RecentlyAddedBlockAdmin.php
 ```
 
 Show in admin.
-
-## 21-translation
-
-**Reload fixtures**
-
-Page locale pattern in admin. Translate one presentation to demo.
-
-```
-config.yml (lunetics, %locales%, doctrine, cmf_core)
-routing.yml home_redirect
-base.html.twig (locale_chooser)
-config_admin.yml (translatable extension)
-```
-
-**1 slide translation**
-
-*But URL is not translated*
-
-## 22-separate...
-
-**Reload fixtures**
-
-*1 slide routing+menu*
-
-```
-explain new fixtures.
-```
