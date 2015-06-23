@@ -200,6 +200,29 @@ config.yml liip_imagine, cmf_media
 list_compact.html.twig
 ```
 
+## 18-multilang
+
+**Clear Cache** (new translation file)
+
+```
+AppKernel => LuneticsLocaleBundle
+base.html.twig => locale_switcher
+config.yml => doctrine_phpcr.odm.locales, cmf_core.multilang.locales, lunetics_locale
+LoadOverviewData => setAddLocalePattern, bindTranslation
+```
+
+## 19-translated-urls
+
+**Load fixtures**
+
+**1 Slide**
+
+Separate routes for translated URLs
+
+```
+LoadTranslatedUrlData.php
+```
+
 # Future
 
 ## 18-blocks
